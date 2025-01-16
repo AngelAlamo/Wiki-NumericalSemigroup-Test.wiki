@@ -1,0 +1,1 @@
+Esta página estructura las definiciones básicas sobre semigrupos numéricos
