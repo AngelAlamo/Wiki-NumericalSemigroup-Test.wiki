@@ -1,2 +1,2 @@
 * [[Conceptos básicos]]
- * [[Conceptos básicos#Conjunto]]
+  * [[Conjunto]]
