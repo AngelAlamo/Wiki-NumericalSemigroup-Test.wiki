@@ -1,5 +1,5 @@
 * [[Conceptos básicos]]
   * [[Conjunto]]
-  * [[Operación binaria]]
+  * [[Operación binaria interna]]
   * [[Semigrupo]]
   * [[Monoide]]
