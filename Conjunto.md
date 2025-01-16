@@ -1,0 +1,1 @@
+Un conjunto es una agrupación de elementos que comparten una propiedad en común y que conforman un todo. Un conjunto está completamente determinado por los elementos que pertenecen.
